@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Rakesh 👋
 
-<!--
-**Rakesh-Shreekanth-M-M/Rakesh-Shreekanth-M-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 First Year CSE Student | Builder | Hackathon Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- JavaScript | TypeScript | Dart  
+- IoT + Hardware Integration  
+- Git & GitHub  
+
+---
+
+## 🏆 Experience
+- 🧠 Built Smart Sericulture Monitoring System  
+- 🚀 Participated in Hackathons (MIT Mysuru, EDWINNOVA)  
+- 🤝 Member of Mind Mesh Community  
+
+---
+
+## 📌 Current Focus
+- Building real-world projects  
+- Strengthening problem-solving skills  
+- Exploring AI + IoT  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: (paste your link here)
