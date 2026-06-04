@@ -26,4 +26,4 @@
 ---
 
 ## 📫 Connect with me
-- LinkedIn: (paste your link here)
+- LinkedIn:https://www.linkedin.com/in/rakesh-shreekanth-m-m-b92b38388?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
